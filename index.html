@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odonto Partners — Clínica Odontológica & Procedimentos Avançados</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" onclick="navigate('home'); return false;">
+                <i data-lucide="smile" style="color:var(--brand-primary);"></i>
+                Odonto <span>Partners</span>
+            </a>
+
+            <nav class="nav-links" id="desktopNav">
+                <a href="#inicio" onclick="navigate('home'); return false;" class="active">Início</a>
+                <a href="#sobre" onclick="navigate('sobre'); return false;">Sobre</a>
+                <a href="#espaco" onclick="navigate('espaco'); return false;">Nosso Espaço</a>
+                <a href="#equipe" onclick="navigate('equipe'); return false;">Dentistas & Formação</a>
+                <a href="#procedimentos" onclick="navigate('procedimentos'); return false;">Procedimentos</a>
+                <a href="#feedback" onclick="navigate('feedback'); return false;">Depoimentos</a>
+                <a href="#contato" onclick="navigate('contato'); return false;">Contato</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-cart interactive-btn" onclick="toggleCartDrawer()">
+                    <i data-lucide="shopping-bag" style="width:18px; height:18px;"></i>
+                    <span>Sacola (<span id="cartCount">0</span>)</span>
+                </button>
+                <button class="mobile-menu-btn interactive-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu">
+                    <svg width="24" height="20" viewBox="0 0 24 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                        <rect y="8.4" width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                        <rect y="16.8" width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    
+    <!-- MENU MOBILE COM GAVETA E ABAS ESTILIZADAS -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <a href="#inicio" onclick="navigate('home'); toggleMobileMenu(); return false;" class="interactive-btn">Início</a>
+        <a href="#sobre" onclick="navigate('sobre'); toggleMobileMenu(); return false;" class="interactive-btn">Sobre a Clínica</a>
+        <a href="#procedimentos" onclick="navigate('procedimentos'); toggleMobileMenu(); return false;" class="interactive-btn">Procedimentos</a>
+        <a href="#espaco" onclick="navigate('espaco'); toggleMobileMenu(); return false;" class="interactive-btn">Consultório</a>
+        <a href="#equipe" onclick="navigate('equipe'); toggleMobileMenu(); return false;" class="interactive-btn">Dentistas & Formação</a>
+        <a href="#feedback" onclick="navigate('feedback'); toggleMobileMenu(); return false;" class="interactive-btn">Depoimentos</a>
+        <a href="#contato" onclick="navigate('contato'); toggleMobileMenu(); return false;" class="interactive-btn">Agendamento</a>
+    </div>
+    </header>
+
+    <main>
+        <!-- VIEW: INÍCIO -->
+        <section id="view-home" class="view active">
+            <div class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <span style="background: rgba(2,132,199,0.12); color: var(--brand-primary); padding: 6px 16px; border-radius: 20px; font-weight:700; font-size:0.85rem; display:inline-block; margin-bottom:16px; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);">
+                            Excelência em Saúde Bucal & Estética
+                        </span>
+                        <h1>O sorriso perfeito que você sempre <span>sonhou</span>.</h1>
+                        <p>Tratamentos odontológicos avançados, implantes, lentes de contato dental e harmonização com tecnologia de ponta e conforto absoluto.</p>
+                        <button class="btn-primary interactive-btn" onclick="navigate('procedimentos')">
+                            Ver Procedimentos <i data-lucide="arrow-right" style="width:18px; height:18px;"></i>
+                        </button>
+                    </div>
+                    <div class="hero-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Sorriso Paciente" class="hero-main-img interactive-btn" style="cursor:default;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEÇÃO SOBRE NA HOME -->
+            <div class="about-section">
+                <div class="container about-grid">
+                    <div>
+                        <span class="card-tag">Nossa Missão</span>
+                        <h2 style="font-family:'Fraunces', serif; font-size:2.2rem; margin:10px 0 20px; color:var(--brand-dark);">Transformando Vidas Através do Sorriso</h2>
+                        <p style="color:var(--brand-text); margin-bottom:16px;">Fundada com o propósito de redefinir a experiência odontológica, a <strong>Odonto Partners</strong> une profissionais altamente qualificados e tecnologia de ponta em um ambiente projetado para o seu bem-estar.</p>
+                        <p style="color:var(--brand-text); margin-bottom:24px;">Oferecemos atendimento humanizado, planejamento digital do sorriso e total ausência de dor em nossos protocolos.</p>
+                        <button class="btn-primary interactive-btn" onclick="navigate('sobre')">Saiba Mais</button>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Clínica Odontológica" style="width:100%; border-radius:24px; box-shadow:var(--sombra-card); object-fit:cover; height:340px;" class="interactive-btn">
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARROSSEL DE IMAGENS GRANDES (ESPAÇO E PROFISSIONAIS) -->
+            <div class="container section">
+                <h2 class="section-title">Conheça Nosso Espaço & Profissionais</h2>
+                <div class="carousel-container interactive-btn" style="cursor:default;">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1200&q=80" alt="Consultório moderno"></div>
+                        <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80" alt="Equipe médica especializada"></div>
+                        <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80" alt="Recepção acolhedora"></div>
+                        <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80" alt="Tecnologia de ponta"></div>
+                    </div>
+                    <button class="carousel-btn carousel-prev interactive-btn" onclick="moveCarousel(-1)"><i data-lucide="chevron-left"></i></button>
+                    <button class="carousel-btn carousel-next interactive-btn" onclick="moveCarousel(1)"><i data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- PROCEDIMENTOS EM DESTAQUE -->
+            <div class="container section">
+                <h2 class="section-title">Procedimentos em Destaque</h2>
+                <div class="cards-grid" id="homeProceduresGrid"></div>
+            </div>
+
+            <!-- DEPOIMENTOS -->
+            <div class="container section">
+                <h2 class="section-title">O que Nossos Pacientes Dizem</h2>
+                <div class="testimonials-grid" id="homeTestimonialsGrid"></div>
+            </div>
+        </section>
+
+        
+        <!-- VIEW: EQUIPE DE DENTISTAS -->
+        <section id="view-equipe" class="view">
+            <div class="container section">
+                <h2 class="section-title">Nossa Equipe de Dentistas & Formação</h2>
+                <p style="text-align:center; color:var(--brand-text); max-width:700px; margin:0 auto 40px auto;">Profissionais altamente qualificados com especializações nas melhores universidades do Brasil e do exterior.</p>
+                <div class="cards-grid" id="dentistsGrid">
+                    <div class="procedure-card interactive-btn">
+                        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Ricardo Santos"></div>
+                        <div class="card-body">
+                            <div>
+                                <span class="card-tag">CRO-SP 89.412</span>
+                                <h3>Dr. Ricardo Santos</h3>
+                                <p><strong>Especialidade:</strong> Implantodontia & Cirurgia Avançada</p>
+                                <p style="font-size:0.88rem; color:var(--brand-text); margin-top:8px;">Graduado pela USP, Mestre em Implantodontia pela FOUSP e fellow em Cirurgia Oral Avançada pela Harvard Dental School.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="procedure-card interactive-btn">
+                        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1594824813589-9a2c3a50d276?auto=format&fit=crop&w=600&q=80" alt="Dra. Fernanda Lima"></div>
+                        <div class="card-body">
+                            <div>
+                                <span class="card-tag">CRO-SP 74.290</span>
+                                <h3>Dra. Fernanda Lima</h3>
+                                <p><strong>Especialidade:</strong> Estética Dental & Lentes</p>
+                                <p style="font-size:0.88rem; color:var(--brand-text); margin-top:8px;">Graduada pela UNESP, Especialista em Prótese Dentária e Dentística Restauradora pela ABO.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="procedure-card interactive-btn">
+                        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Lucas Almeida"></div>
+                        <div class="card-body">
+                            <div>
+                                <span class="card-tag">CRO-SP 95.118</span>
+                                <h3>Dr. Lucas Almeida</h3>
+                                <p><strong>Especialidade:</strong> Ortodontia & Alinhadores</p>
+                                <p style="font-size:0.88rem; color:var(--brand-text); margin-top:8px;">Especialista em Ortodontia Preventiva e Corretiva pela UNICAMP, Credenciado Invisalign Doctor Top Speaker.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: SOBRE -->
+        <section id="view-sobre" class="view">
+            <div class="container section" style="max-width:800px;">
+                <h2 class="section-title">Sobre a Odonto Partners</h2>
+                <p style="color:var(--brand-text); font-size:1.1rem; margin-bottom:20px;">A <strong>Odonto Partners</strong> é referência em odontologia de alta performance. Nossa equipe multidisciplinar é formada por especialistas formados nas melhores universidades do país, comprometidos com a excelência clínica e a estética natural.</p>
+                <p style="color:var(--brand-text); font-size:1.1rem; margin-bottom:20px;">Contamos com laboratório próprio de próteses, scanner intraoral 3D e salas cirúrgicas equipadas com o que há de mais moderno no mercado internacional.</p>
+                <div style="margin-top:40px; display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+                    <div style="background:#fff; padding:24px; border-radius:16px; border:1px solid var(--borda); box-shadow:var(--sombra-card);" class="interactive-btn">
+                        <h3 style="color:var(--brand-primary); margin-bottom:8px;">Visão</h3>
+                        <p style="font-size:0.95rem; color:var(--brand-text);">Ser a clínica mais recomendada pela qualidade técnica e atendimento humanizado.</p>
+                    </div>
+                    <div style="background:#fff; padding:24px; border-radius:16px; border:1px solid var(--borda); box-shadow:var(--sombra-card);" class="interactive-btn">
+                        <h3 style="color:var(--brand-primary); margin-bottom:8px;">Valores</h3>
+                        <p style="font-size:0.95rem; color:var(--brand-text);">Ética, transparência, segurança absoluta e amor pela profissão.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: ESPAÇO -->
+        <section id="view-espaco" class="view">
+            <div class="container section">
+                <h2 class="section-title">Nossa Estrutura</h2>
+                <p style="text-align:center; color:var(--brand-text); max-width:650px; margin:0 auto 30px auto;">Ambientes climatizados, esterilização rigorosa e total conforto para você e sua família.</p>
+                <div class="cards-grid">
+                    <div class="procedure-card interactive-btn"><div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80" alt="Consultório"></div><div class="card-body"><h3>Consultórios Modernos</h3><p>Equipados com cadeiras ergonômicas e multimídia.</p></div></div>
+                    <div class="procedure-card interactive-btn"><div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Equipe"></div><div class="card-body"><h3>Equipe Especializada</h3><p>Profissionais atualizados com as técnicas globais.</p></div></div>
+                    <div class="procedure-card interactive-btn"><div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80" alt="Recepção"></div><div class="card-body"><h3>Recepção Premium</h3><p>Espaço aconchegante com café gourmet e Wi-Fi.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: PROCEDIMENTOS -->
+        <section id="view-procedimentos" class="view">
+            <div class="container section">
+                <h2 class="section-title">Catálogo de Procedimentos</h2>
+                <div style="display:grid; grid-template-columns: 1fr 260px; gap:16px; margin-bottom:28px;">
+                    <input type="text" id="procedureSearch" placeholder="Buscar procedimento (ex: lente, implante)..." oninput="renderProcedures()" style="padding:12px 16px; border-radius:12px; border:1px solid var(--borda); background:#fff; font-size:0.95rem; box-shadow:var(--sombra-card);" class="interactive-btn">
+                    <select id="procedureCategoryFilter" onchange="renderProcedures()" style="padding:12px 16px; border-radius:12px; border:1px solid var(--borda); background:#fff; font-size:0.95rem; box-shadow:var(--sombra-card);" class="interactive-btn">
+                        <option value="Todas">Todas as Categorias</option>
+                        <option value="Estética">Estética Dental</option>
+                        <option value="Cirurgia">Cirurgia & Implantes</option>
+                        <option value="Prevenção">Prevenção & Clareamento</option>
+                    </select>
+                </div>
+                <div class="cards-grid" id="allProceduresGrid"></div>
+            </div>
+        </section>
+
+        <!-- VIEW: FEEDBACK -->
+        <section id="view-feedback" class="view">
+            <div class="container section">
+                <h2 class="section-title">Depoimentos dos Pacientes</h2>
+                <div class="testimonials-grid" id="fullTestimonialsGrid"></div>
+            </div>
+        </section>
+
+        <!-- VIEW: CONTATO -->
+        <section id="view-contato" class="view">
+            <div class="container section">
+                <h2 class="section-title">Agende sua Consulta</h2>
+                <div style="background:#fff; border:1px solid var(--borda); border-radius:24px; padding:32px; max-width:600px; margin:0 auto; box-shadow:var(--sombra-card);" class="interactive-btn">
+                    <form onsubmit="scheduleWhatsApp(event)">
+                        <div style="margin-bottom:16px;">
+                            <label style="display:block; font-weight:700; margin-bottom:6px; font-size:0.9rem;">Nome Completo</label>
+                            <input type="text" id="patientName" required placeholder="Seu nome" style="width:100%; padding:12px; border:1px solid var(--borda); border-radius:10px; box-shadow:var(--sombra-card);" class="interactive-btn">
+                        </div>
+                        <div style="margin-bottom:16px;">
+                            <label style="display:block; font-weight:700; margin-bottom:6px; font-size:0.9rem;">Procedimento Desejado</label>
+                            <select id="patientService" style="width:100%; padding:12px; border:1px solid var(--borda); border-radius:10px; background:#fff; box-shadow:var(--sombra-card);" class="interactive-btn">
+                                <option value="Avaliação Geral">Avaliação Geral</option>
+                                <option value="Clareamento a Laser">Clareamento a Laser</option>
+                                <option value="Lentes de Contato Dental">Lentes de Contato Dental</option>
+                                <option value="Implantes Dentários">Implantes Dentários</option>
+                            </select>
+                        </div>
+                        <div style="margin-bottom:24px;">
+                            <label style="display:block; font-weight:700; margin-bottom:6px; font-size:0.9rem;">Data Preferida</label>
+                            <input type="date" id="patientDate" required style="width:100%; padding:12px; border:1px solid var(--borda); border-radius:10px; box-shadow:var(--sombra-card);" class="interactive-btn">
+                        </div>
+                        <button type="submit" class="btn-primary interactive-btn" style="width:100%; justify-content:center; background:#25D366; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);">
+                            <i data-lucide="message-circle" style="width:18px; height:18px;"></i> Agendar via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SACOLA LATERAL (DRAWER) -->
+    <div class="drawer-overlay" id="drawerOverlay" onclick="toggleCartDrawer()"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3 style="font-size:1.2rem; font-weight:700;">Procedimentos Selecionados</h3>
+            <button class="interactive-btn" onclick="toggleCartDrawer()" style="background:#fff; border:1px solid var(--borda); width:36px; height:36px; border-radius:10px; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:var(--sombra-card);"><i data-lucide="x"></i></button>
+        </div>
+        <div class="drawer-body" id="drawerCartItems">
+            <p style="color:#888;">Nenhum procedimento selecionado.</p>
+        </div>
+        <div class="drawer-footer">
+            <div style="display:flex; justify-content:space-between; margin-bottom:16px; font-weight:700; font-size:1.1rem;">
+                <span>Estimativa:</span>
+                <span id="drawerTotalPrice">R$ 0,00</span>
+            </div>
+            <button class="btn-primary interactive-btn cart-checkout-btn" style="width:100%; justify-content:center; background:#25D366; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);" onclick="checkoutWhatsApp()">
+                <i data-lucide="message-circle" style="width:18px; height:18px;"></i> Solicitar Orçamento no WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- FOOTER COM ABAS -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="logo" style="margin-bottom:12px; display:inline-flex;">
+                    <i data-lucide="smile" style="color:var(--brand-primary);"></i>
+                    Odonto <span>Partners</span>
+                </a>
+                <p style="font-size:0.9rem; color:var(--brand-text); max-width:300px;">Tecnologia avançada e atendimento humanizado para o seu sorriso.</p>
+            </div>
+            <div>
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio" onclick="navigate('home'); return false;">Início</a></li>
+                    <li><a href="#sobre" onclick="navigate('sobre'); return false;">Sobre</a></li>
+                    <li><a href="#espaco" onclick="navigate('espaco'); return false;">Nosso Espaço</a>
+                <a href="#equipe" onclick="navigate('equipe'); return false;">Dentistas & Formação</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#procedimentos" onclick="navigate('procedimentos'); return false;">Procedimentos</a></li>
+                    <li><a href="#feedback" onclick="navigate('feedback'); return false;">Depoimentos</a></li>
+                    <li><a href="#contato" onclick="navigate('contato'); return false;">Contato</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <p style="font-size:0.9rem;">Av. Gabriel de Lara, 850</p>
+                <p style="font-size:0.9rem;">WhatsApp: (41) 99888-7766</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Odonto Partners — Todos os direitos reservados</span>
+            <a href="admin.html" class="hidden-owner-link" title="Área Restrita">.</a>
+        </div>
+    </footer>
+
+    <script src="js/store.js"></script>
+    <script>
+        function toggleMobileMenu() {
+            const drawer = document.getElementById("mobileNavDrawer");
+            if (drawer) drawer.classList.toggle("open");
+        }
+    </script>
+</body>
+</html>
